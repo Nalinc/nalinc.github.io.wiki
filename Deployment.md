@@ -1,6 +1,6 @@
 Welcome to the nalinc.github.io wiki!
 
-Source lives in **source** branch, so make sure to change/update things only in 'source'
+Source lives in **source** branch. **master** branch is automatically maintained via deployment script. So make sure to change/update things only in 'source'. 
 
 1. `$ git checkout source`
 
