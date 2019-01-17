@@ -1,11 +1,17 @@
 Welcome to the nalinc.github.io wiki!
 
-`$ bundle install`
+Source lives in **source** branch, so make sure to change/update things only in 'source'
 
-`$ bundle exec jekyll serve`
+1. `$ git checkout source`
 
-`git add .`
+2. Change things
 
-`git commit -m "<commit message>"`
+3. `$ bundle install`
 
-`$ ./bin/deploy [--user]`
+4. `$ bundle exec jekyll serve`
+
+5. `git add .`
+
+6. `git commit -m "<commit message>"`
+
+7. `$ ./bin/deploy [--user]`
